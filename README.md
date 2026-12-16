@@ -1,2 +1,73 @@
-# END-TO-END-SEO-ZENITH-GROUP
-Recruiter-ready SEO engineering portfolio: technical SEO, Google Search Console, AEO, GEO, performance and evidence-based project case studies.
+# END-TO-END SEO — ZENITH GROUP
+### SEO engineering · Search visibility · AI-assisted web optimization
+
+A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication documents the first independently reviewed case study. Other websites will be added after their identities and evidence are verified.
+
+![Portfolio structure](assets/portfolio-roadmap.svg)
+
+## Start here
+
+| Project | Domain | Latest documented release | Evidence | Status |
+|---|---|---:|---|---|
+| **[SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) | Verified case study; outcome monitoring pending |
+| SEO-002–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
+
+**Reviewer path:** Open SEO-001 README, inspect the live website and dated public tests, then read the implementation log, evidence register and audit script.
+
+## Flagship result — SEO-001
+
+| Evidence-backed metric | Before | After |
+|---|---:|---:|
+| Homepage mobile Lighthouse performance | 89 | **99** |
+| Homepage desktop Lighthouse performance | 99 | **100** |
+| Homepage mobile LCP | 3.7 s | **2.0 s** |
+| Homepage desktop LCP | 0.8 s | **0.4 s** |
+| V13 area guide Lighthouse performance | — | **100 mobile / desktop** |
+| V13 area guide Lighthouse SEO | — | **100** |
+| Legacy permanent redirects | Broken legacy routes | **6 HTTP 301 verified** |
+| Editorial outreach | — | **12 sent; 0 confirmed backlinks** |
+
+[Full performance evidence](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence)
+
+The 92% readiness assessment is a subjective progress estimate for this one project. It is not a Google metric and does not mean 92% of 320 domains have been completed. Lighthouse is a lab/tool score, not proof of ranking improvements. Historic Google visibility baseline: 3,253 impressions, 4 clicks, average position 56.7 over three months ending Dec 14; post-release ranking results not yet measured.
+
+## End-to-end delivery framework
+
+```mermaid
+flowchart TD
+ A[01 Inventory and ownership] --> B[02 Search Console baseline]
+ B --> C[03 Crawl and technical audit]
+ C --> D[04 Prioritized remediation]
+ D --> E[05 Content SEO, AEO, GEO]
+ E --> F[06 Web performance and QA]
+ F --> G[07 Publish and verify]
+ G --> H[08 Editorial outreach]
+ G --> I[09 Search Console recrawl]
+ H --> J[10 Measure outcomes]
+ I --> J
+ J --> K[Update backlog from evidence]
+```
+
+## Navigate the portfolio
+
+- [Project registry](projects/registry.csv) — authoritative IDs; only verified domains get a row.
+- [Portfolio naming and sequencing](docs/portfolio-structure.md) — a consistent framework for all 320 projects.
+- [SEO delivery playbook](docs/seo-playbook.md) — audit, fix, test, deploy, measure.
+- [Case-study template](templates/PROJECT-README.md) — standardized README for each project repository.
+- [Evidence and privacy policy](docs/evidence-policy.md) — real measurements, dated screenshots, honest limitations.
+- [Project registration template](templates/project-intake.csv) — import domains in batches and validate before publishing.
+
+## What this portfolio demonstrates
+- Technical SEO: crawl diagnostics, redirects, canonicalization, robots, XML sitemap and structured data.
+- Data-led content: search intent, keyword opportunity analysis, source-backed content, answer-first sections, AEO and GEO.
+- Frontend performance: LCP optimization, responsive images, lazy/deferred loading, accessibility and lab verification.
+- Operational governance: versioned releases, rollback-minded checks, evidence provenance, monitoring and ethical backlink acquisition.
+- Repeatability at enterprise scale: project IDs, baseline datasets, templates, release gates and a public technical validation script.
+
+## Career positioning
+
+This portfolio is designed to support a UAE enterprise digital/SEO engineering career target, including AED 30,000–50,000 monthly compensation aspirations. That is a career objective, not a salary claim or guaranteed hiring outcome. Recruiters should assess demonstrated implementation, reproducible evidence, scale discipline and measurable outcomes. Projects are AI-assisted; the portfolio distinguishes verified deliverables from planned work and external outcomes.
+
+## Publication principles
+
+Only public, sanitized evidence is included. No internal accounts, credentials, confidential client data or private dashboards are published. No invented projects, paid-link schemes, guaranteed rankings or inflated performance claims. All dates and test evidence are explicitly scoped.
