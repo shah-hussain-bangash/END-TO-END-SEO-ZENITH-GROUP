@@ -37,6 +37,20 @@ The 92% readiness assessment is a subjective progress estimate for this one proj
 
 **Recruiter review pack:** [Executive PDF](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/SEO-001-Executive-Case-Study.pdf) · [84-second evidence walkthrough](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/SEO-001-Evidence-Walkthrough.mp4) · [Structured data validation](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/structured-data-2026-12-16.md) ([passing CI run](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030), 8 pages, zero JSON parse errors) · [Organic ranking and backlink monitoring plan](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/outcome-monitoring.md). The JSON-LD audit is syntax/type inventory, not rich-result eligibility; outcomes remain pending.
 
+## Visual proof — SEO-001
+
+Click any real screenshot for its source report. All captures are from 16 December 2026. The Search Console report is a pre-final-release baseline.
+
+| PageSpeed: homepage (99 mobile) | Search Console: sitemap success |
+|---|---|
+| [![Homepage Lighthouse performance evidence](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/homepage-pagespeed-mobile.png)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/screenshots/homepage-pagespeed-mobile.png) | [![Actual Search Console sitemap evidence](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/gsc-sitemap-2026-12-16.png)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/screenshots/gsc-sitemap-2026-12-16.png) |
+
+| Technical SEO CI: passed | JSON-LD CI: passed |
+|---|---|
+| [![Actual public SEO audit run #1](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) | [![Actual structured data run #1](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) |
+
+[Full dated evidence gallery and scope](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/README.md). Both CI runs succeeded with a non-blocking runner action-version warning. No post-release ranking uplift is claimed.
+
 ## End-to-end delivery framework
 
 ```mermaid
