@@ -9,7 +9,7 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 | Project | Domain | Latest documented release | Evidence | Status |
 |---|---|---:|---|---|
-| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | First verified redirect repair | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; first redirect repaired |
+| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | Two verified repairs | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; redirect and sitemap repairs verified |
 | **[SEO-002 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
 | SEO-003–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
@@ -32,7 +32,7 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 The 92% readiness assessment is a subjective progress estimate for this one project. It is not a Google metric and does not mean 92% of 320 domains have been completed. Lighthouse is a lab/tool score, not proof of ranking improvements. Historic Google visibility baseline: 3,253 impressions, 4 clicks, average position 56.7 over three months ending Dec 14; post-release ranking results not yet measured.
 
-[SEO-002 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; SEO-001 is registered; first redirect repair is documented and remaining implementation is open.
+[SEO-002 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; SEO-001 is registered; redirect and sitemap repairs are documented and remaining implementation is open.
 
 **Additional verification (16 December 2026):** [Actual sanitized Search Console screenshots](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/gsc-baseline-2026-12-16.md) and [passing GitHub Actions audit #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) — 8 canonical pages and 4 specified article redirects passed. [Permanent JSON output](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/ci/2026-12-16-audit-run-1.json). Ranking uplift and acquired backlinks remain unverified.
 
@@ -54,7 +54,7 @@ Click any real screenshot for its source report. All captures are from 16 Decemb
 
 ## Active flagship implementation — SEO-001
 
-[Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/baseline-audit.md). One obsolete 410 rule changed to 301; live browser navigation verified. [Actual rule evidence](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/evidence/screenshots/rank-math-risk-redirect-2026-12-16.png). No ranking gains claimed.
+[Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/baseline-audit.md). One obsolete 410 rule changed to 301; live browser navigation verified. [Actual rule evidence](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/evidence/screenshots/rank-math-risk-redirect-2026-12-16.png). A removed article was also excluded from the live post sitemap; [implementation log](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/implementation-log.md). No ranking gains claimed.
 
 ## End-to-end delivery framework
 
