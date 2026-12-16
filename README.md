@@ -1,7 +1,7 @@
 # END-TO-END SEO — ZENITH GROUP
 ### SEO engineering · Search visibility · AI-assisted web optimization
 
-A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study and one active baseline audit. Other websites will be added after their identities and evidence are verified.
+A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study and one active implementation project. Other websites will be added after their identities and evidence are verified.
 
 ![Portfolio structure](assets/portfolio-roadmap.svg)
 
@@ -9,13 +9,13 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 | Project | Domain | Latest documented release | Evidence | Status |
 |---|---|---:|---|---|
-| **[SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
-| **[SEO-002 — Zenith Developer](https://github.com/shah-hussain-bangash/SEO-002-Zenith-Developer)** | [Live website](https://zenithdeveloper.com/) | Current live site; baseline | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/SEO-002-Zenith-Developer/tree/main/evidence) | Audit in progress; no changes claimed |
+| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | First verified redirect repair | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; first redirect repaired |
+| **[SEO-002 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
 | SEO-003–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
-**Reviewer path:** Open SEO-001 README, inspect the live website and dated public tests, then read the implementation log, evidence register and audit script.
+**Reviewer path:** Open SEO-002 README, inspect the live website and dated public tests, then read the implementation log, evidence register and audit script.
 
-## Flagship result — SEO-001
+## Verified implementation case study — SEO-002
 
 | Evidence-backed metric | Before | After |
 |---|---:|---:|
@@ -28,33 +28,33 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 | Legacy permanent redirects | Broken legacy routes | **6 HTTP 301 verified** |
 | Editorial outreach | — | **12 sent; 0 confirmed backlinks** |
 
-[Full performance evidence](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence)
+[Full performance evidence](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence)
 
 The 92% readiness assessment is a subjective progress estimate for this one project. It is not a Google metric and does not mean 92% of 320 domains have been completed. Lighthouse is a lab/tool score, not proof of ranking improvements. Historic Google visibility baseline: 3,253 impressions, 4 clicks, average position 56.7 over three months ending Dec 14; post-release ranking results not yet measured.
 
-[SEO-001 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; SEO-002 is registered and its baseline is documented; implementation remains open.
+[SEO-002 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; SEO-001 is registered; first redirect repair is documented and remaining implementation is open.
 
-**Additional verification (16 December 2026):** [Actual sanitized Search Console screenshots](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/gsc-baseline-2026-12-16.md) and [passing GitHub Actions audit #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) — 8 canonical pages and 4 specified article redirects passed. [Permanent JSON output](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/ci/2026-12-16-audit-run-1.json). Ranking uplift and acquired backlinks remain unverified.
+**Additional verification (16 December 2026):** [Actual sanitized Search Console screenshots](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/gsc-baseline-2026-12-16.md) and [passing GitHub Actions audit #1](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) — 8 canonical pages and 4 specified article redirects passed. [Permanent JSON output](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/ci/2026-12-16-audit-run-1.json). Ranking uplift and acquired backlinks remain unverified.
 
-**Recruiter review pack:** [Executive PDF](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/SEO-001-Executive-Case-Study.pdf) · [84-second evidence walkthrough](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/SEO-001-Evidence-Walkthrough.mp4) · [Structured data validation](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/structured-data-2026-12-16.md) ([passing CI run](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030), 8 pages, zero JSON parse errors) · [Organic ranking and backlink monitoring plan](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/outcome-monitoring.md). The JSON-LD audit is syntax/type inventory, not rich-result eligibility; outcomes remain pending.
+**Recruiter review pack:** [Executive PDF](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/docs/SEO-001-Executive-Case-Study.pdf) · [84-second evidence walkthrough](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/SEO-001-Evidence-Walkthrough.mp4) · [Structured data validation](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/structured-data-2026-12-16.md) ([passing CI run](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030), 8 pages, zero JSON parse errors) · [Organic ranking and backlink monitoring plan](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/outcome-monitoring.md). The JSON-LD audit is syntax/type inventory, not rich-result eligibility; outcomes remain pending.
 
-## Visual proof — SEO-001
+## Visual proof — SEO-002
 
 Click any real screenshot for its source report. All captures are from 16 December 2026. The Search Console report is a pre-final-release baseline.
 
 | PageSpeed: homepage (99 mobile) | Search Console: sitemap success |
 |---|---|
-| [![Homepage Lighthouse performance evidence](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/homepage-pagespeed-mobile.png)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/screenshots/homepage-pagespeed-mobile.png) | [![Actual Search Console sitemap evidence](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/gsc-sitemap-2026-12-16.png)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/screenshots/gsc-sitemap-2026-12-16.png) |
+| [![Homepage Lighthouse performance evidence](https://raw.githubusercontent.com/shah-hussain-bangash/averagerentalyielddubai.com/main/evidence/screenshots/homepage-pagespeed-mobile.png)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/screenshots/homepage-pagespeed-mobile.png) | [![Actual Search Console sitemap evidence](https://raw.githubusercontent.com/shah-hussain-bangash/averagerentalyielddubai.com/main/evidence/screenshots/gsc-sitemap-2026-12-16.png)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/screenshots/gsc-sitemap-2026-12-16.png) |
 
 | Technical SEO CI: passed | JSON-LD CI: passed |
 |---|---|
-| [![Actual public SEO audit run #1](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) | [![Actual structured data run #1](https://raw.githubusercontent.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/main/evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030) |
+| [![Actual public SEO audit run #1](https://raw.githubusercontent.com/shah-hussain-bangash/averagerentalyielddubai.com/main/evidence/screenshots/github-actions-seo-audit-run-1.jpg)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013) | [![Actual structured data run #1](https://raw.githubusercontent.com/shah-hussain-bangash/averagerentalyielddubai.com/main/evidence/screenshots/github-actions-structured-data-run-1.jpg)](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49773302030) |
 
-[Full dated evidence gallery and scope](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/README.md). Both CI runs succeeded with a non-blocking runner action-version warning. No post-release ranking uplift is claimed.
+[Full dated evidence gallery and scope](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/README.md). Both CI runs succeeded with a non-blocking runner action-version warning. No post-release ranking uplift is claimed.
 
-## Active flagship audit — SEO-002
+## Active flagship implementation — SEO-001
 
-[Zenith Developer](https://github.com/shah-hussain-bangash/SEO-002-Zenith-Developer) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/SEO-002-Zenith-Developer/blob/main/docs/baseline-audit.md). No fixes or ranking gains claimed.
+[Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/baseline-audit.md). One obsolete 410 rule changed to 301; live browser navigation verified. [Actual rule evidence](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/evidence/screenshots/rank-math-risk-redirect-2026-12-16.png). No ranking gains claimed.
 
 ## End-to-end delivery framework
 
