@@ -9,7 +9,7 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 | Project | Domain | Latest documented release | Evidence | Status |
 |---|---|---:|---|---|
-| **[SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) | Verified case study; outcome monitoring pending |
+| **[SEO-001 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
 | SEO-002–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
 **Reviewer path:** Open SEO-001 README, inspect the live website and dated public tests, then read the implementation log, evidence register and audit script.
@@ -30,6 +30,8 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 [Full performance evidence](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/tree/main/evidence)
 
 The 92% readiness assessment is a subjective progress estimate for this one project. It is not a Google metric and does not mean 92% of 320 domains have been completed. Lighthouse is a lab/tool score, not proof of ranking improvements. Historic Google visibility baseline: 3,253 impressions, 4 clicks, average position 56.7 over three months ending Dec 14; post-release ranking results not yet measured.
+
+[SEO-001 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; the next ID is SEO-002 once its domain is approved.
 
 ## End-to-end delivery framework
 
