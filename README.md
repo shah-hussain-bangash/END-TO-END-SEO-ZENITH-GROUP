@@ -35,6 +35,8 @@ The 92% readiness assessment is a subjective progress estimate for this one proj
 
 **Additional verification (16 December 2026):** [Actual sanitized Search Console screenshots](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/gsc-baseline-2026-12-16.md) and [passing GitHub Actions audit #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) — 8 canonical pages and 4 specified article redirects passed. [Permanent JSON output](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/ci/2026-12-16-audit-run-1.json). Ranking uplift and acquired backlinks remain unverified.
 
+**Recruiter review pack:** [Executive PDF](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/SEO-001-Executive-Case-Study.pdf) · [84-second evidence walkthrough](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/SEO-001-Evidence-Walkthrough.mp4) · [Structured data validation](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/structured-data-2026-12-16.md) ([passing CI run](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49773302030), 8 pages, zero JSON parse errors) · [Organic ranking and backlink monitoring plan](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/outcome-monitoring.md). The JSON-LD audit is syntax/type inventory, not rich-result eligibility; outcomes remain pending.
+
 ## End-to-end delivery framework
 
 ```mermaid
