@@ -33,6 +33,8 @@ The 92% readiness assessment is a subjective progress estimate for this one proj
 
 [SEO-001 detailed readiness scorecard (12 categories) and remaining-work checklist](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/docs/seo-readiness-assessment.md). Projects are added one website at a time; the next ID is SEO-002 once its domain is approved.
 
+**Additional verification (16 December 2026):** [Actual sanitized Search Console screenshots](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/gsc-baseline-2026-12-16.md) and [passing GitHub Actions audit #1](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/actions/runs/49772745013) — 8 canonical pages and 4 specified article redirects passed. [Permanent JSON output](https://github.com/shah-hussain-bangash/SEO-001-Average-Rental-Yield-Dubai/blob/main/evidence/ci/2026-12-16-audit-run-1.json). Ranking uplift and acquired backlinks remain unverified.
+
 ## End-to-end delivery framework
 
 ```mermaid
