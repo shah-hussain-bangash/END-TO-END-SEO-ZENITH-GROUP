@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run a bounded, read-only technical SEO smoke audit on two registered sites."""
 import json
+import re
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -67,12 +68,29 @@ def sitemap(url):
     return kind, items
 
 
+def interstitial(status, headers, body):
+    content_type = headers.get("Content-Type", "").lower()
+    title = re.search(r"<title[^>]*>\s*(.*?)\s*</title>", body, re.IGNORECASE | re.DOTALL)
+    if "text/html" in content_type and title and title.group(1).strip().lower() in {
+        "one moment, please...", "just a moment..."
+    }:
+        return {"status": status, "content_type": content_type, "title": title.group(1).strip()}
+    return None
+
+
 def audit(site):
     project, origin, root_path, content_path, legacy_path, target_path = site
     home = origin + "/"
     target = origin + target_path
     legacy = origin + legacy_path
     home_status, home_headers, home_body = fetch(home)
+    challenge = interstitial(home_status, home_headers, home_body)
+    if challenge:
+        return {
+            "project": project, "origin": origin, "outcome": "inconclusive",
+            "reason": "The public homepage returned an interstitial. Origin checks were not attempted.",
+            "response": challenge,
+        }
     metadata = PageMetadata()
     metadata.feed(home_body)
     canonicals = [urljoin(home, value) for value in metadata.canonicals if value]
@@ -121,7 +139,9 @@ def main():
         evidence = list(pool.map(run_site, SITES))
     print(json.dumps({"checked_at": datetime.now(ZoneInfo("Asia/Dubai")).isoformat(),
                       "sites": evidence}, indent=2))
-    return 0 if all(site.get("checks") and all(site["checks"].values()) for site in evidence) else 1
+    if any(not site.get("checks") or None in site["checks"].values() for site in evidence):
+        return 2
+    return 0 if all(all(site["checks"].values()) for site in evidence) else 1
 
 
 if __name__ == "__main__":
