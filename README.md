@@ -3,13 +3,17 @@
 
 A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study and one active implementation project. Other websites will be added after their identities and evidence are verified.
 
+## My contribution
+
+I audited Search Console baselines and legacy URLs, prioritized redirect and sitemap repairs, and documented verification on both sites. For Average Rental Yield Dubai, I optimized frontend assets and automated public checks for canonical pages and legacy redirects. The documented mobile Lighthouse test improved from **89 to 99** and lab LCP from **3.7 s to 2.0 s**. [Zenith implementation log](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/implementation-log.md) · [Rental Yield audit run](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013)
+
 ![Portfolio structure](assets/portfolio-roadmap.svg)
 
 ## Start here
 
 | Project | Domain | Latest documented release | Evidence | Status |
 |---|---|---:|---|---|
-| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | Two verified repairs | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; redirect and sitemap repairs verified |
+| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | 16 Dec remediation and recrawl checkpoint | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; live browser and XML observations documented |
 | **[SEO-002 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
 | SEO-003–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
@@ -54,7 +58,18 @@ Click any real screenshot for its source report. All captures are from 16 Decemb
 
 ## Active flagship implementation — SEO-001
 
-[Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/baseline-audit.md). One obsolete 410 rule changed to 301; live browser navigation verified. [Actual rule evidence](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/evidence/screenshots/rank-math-risk-redirect-2026-12-16.png). A removed article was also excluded from the live post sitemap; [implementation log](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/implementation-log.md). No ranking gains claimed.
+[Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com) · 16 Dec Search Console: 98,155 impressions, 968 clicks, 1% CTR, average position 20.6 in the prior 3 months. Historical all-known page indexing: 109 indexed, 118 not indexed. 43 of 58 historical 404 examples are unrelated shop-like URLs; legacy project pages and assets require review. [Baseline report](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/baseline-audit.md). One obsolete 410 rule changed to 301, with live browser navigation verified. The 16 December XML refresh also confirmed that the redirected AI article was absent from the public post sitemap. Google accepted selected priority crawl requests; post-request indexing and ranking outcomes remain pending. [Actual rule evidence](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/evidence/screenshots/rank-math-risk-redirect-2026-12-16.png). A removed article was also excluded from the live post sitemap; [implementation log](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/implementation-log.md). No ranking gains claimed.
+
+## Two-site technical smoke audit — 17 December 2026
+
+Run `python3 tools/audit_registered_sites.py` from the repository root. The same read-only audit checks homepage canonical and indexing directives, robots sitemap declaration, one XML sitemap sample, and one selected legacy redirect per registered website.
+
+| Registered site | Result |
+|---|---|
+| **SEO-002 — Average Rental Yield Dubai** | All five smoke checks passed. The sitemap contained eight URLs. The sampled legacy request returned HTTP 301 and its target returned HTTP 200. |
+| **SEO-001 — Zenith Developer** | This runner did not verify the homepage canonical, robots declaration, or redirect headers. The sitemap URL returned HTML with HTTP 200, so XML and legacy sitemap membership checks were inconclusive. A separate sitemap request showed an interstitial titled “One moment, please…”. The 16 December browser and XML evidence remains dated to that rehearsal. |
+
+[Audit script](tools/audit_registered_sites.py) · [Dated JSON result](evidence/2026-12-17-two-site-seo-smoke.json) · [SEO-002 matched-period worksheet](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/outcome-monitoring.md). The outcome window ends on 15 January 2027. Original SEO-001 filenames in the SEO-002 evidence pack retain their historical labels.
 
 ## End-to-end delivery framework
 
