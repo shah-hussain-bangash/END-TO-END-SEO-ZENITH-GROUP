@@ -1,7 +1,7 @@
 # END-TO-END SEO — ZENITH GROUP
 ### SEO engineering · Search visibility · AI-assisted web optimization
 
-A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study and one active implementation project. Other websites will be added after their identities and evidence are verified.
+A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study, one active implementation project and one initial baseline project. Other websites will be added after their identities and evidence are verified.
 
 ## My contribution
 
@@ -15,7 +15,8 @@ I audited Search Console baselines and legacy URLs, prioritized redirect and sit
 |---|---|---:|---|---|
 | **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | 17 Dec public smoke verification | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; live browser and XML observations documented |
 | **[SEO-002 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
-| SEO-003–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
+| **[SEO-003 — Dubai Property Development](https://github.com/shah-hussain-bangash/dubaipropertydevelopment.com)** | [Live website](https://dubaipropertydevelopment.com/) | 17 Dec baseline | [Initial audit](https://github.com/shah-hussain-bangash/dubaipropertydevelopment.com/blob/main/audits/initial-seo-audit.md) | Partial audit; implementation pending |
+| SEO-004–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
 **Reviewer path:** Open SEO-002 README, inspect the live website and dated public tests, then read the implementation log, evidence register and audit script.
 
