@@ -1,0 +1,77 @@
+{
+  "github_actions_run": "https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967",
+  "tested_commit": "2810caee90cc319ba753c0aa40feb0ff43f5794c",
+  "checked_at": "2026-12-17T05:40:55.631847+04:00",
+  "sites": [
+    {
+      "project": "SEO-001",
+      "origin": "https://zenithdeveloper.com",
+      "checks": {
+        "homepage": true,
+        "robots": true,
+        "redirect": true,
+        "sitemap": true,
+        "legacy_excluded": true
+      },
+      "homepage": {
+        "status": 200,
+        "canonical": [
+          "https://zenithdeveloper.com/"
+        ],
+        "noindex": false
+      },
+      "robots": {
+        "status": 200,
+        "root_sitemap_advertised": true
+      },
+      "sitemap": {
+        "root": "https://zenithdeveloper.com/sitemap_index.xml",
+        "sample": "https://zenithdeveloper.com/post-sitemap.xml",
+        "root_kind": "sitemapindex",
+        "entries": 3
+      },
+      "redirect": {
+        "source": "https://zenithdeveloper.com/2024/03/understanding-the-ai-revolution-impacting-jobs-and-economies-2/",
+        "status": 301,
+        "location": "https://zenithdeveloper.com/understanding-the-ai-revolution-impacting-jobs-and-economies/",
+        "expected": "https://zenithdeveloper.com/understanding-the-ai-revolution-impacting-jobs-and-economies/",
+        "target_status": 200
+      }
+    },
+    {
+      "project": "SEO-002",
+      "origin": "https://averagerentalyielddubai.com",
+      "checks": {
+        "homepage": true,
+        "robots": true,
+        "redirect": true,
+        "sitemap": true,
+        "legacy_excluded": true
+      },
+      "homepage": {
+        "status": 200,
+        "canonical": [
+          "https://averagerentalyielddubai.com/"
+        ],
+        "noindex": false
+      },
+      "robots": {
+        "status": 200,
+        "root_sitemap_advertised": true
+      },
+      "sitemap": {
+        "root": "https://averagerentalyielddubai.com/sitemap.xml",
+        "sample": "https://averagerentalyielddubai.com/sitemap.xml",
+        "root_kind": "urlset",
+        "entries": 8
+      },
+      "redirect": {
+        "source": "https://averagerentalyielddubai.com/average-rental-yield-dubai-roi-guide/",
+        "status": 301,
+        "location": "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/",
+        "expected": "https://averagerentalyielddubai.com/blogs/rental-yield-vs-roi-dubai/",
+        "target_status": 200
+      }
+    }
+  ]
+}
