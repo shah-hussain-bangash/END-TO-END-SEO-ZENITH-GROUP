@@ -13,7 +13,7 @@ I audited Search Console baselines and legacy URLs, prioritized redirect and sit
 
 | Project | Domain | Latest documented release | Evidence | Status |
 |---|---|---:|---|---|
-| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | 16 Dec remediation and recrawl checkpoint | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; live browser and XML observations documented |
+| **[SEO-001 — Zenith Developer](https://github.com/shah-hussain-bangash/zenithdeveloper.com)** | [Live website](https://zenithdeveloper.com/) | 17 Dec public smoke verification | [Actual screenshots and audit](https://github.com/shah-hussain-bangash/zenithdeveloper.com/tree/main/evidence) | Implementation in progress; live browser and XML observations documented |
 | **[SEO-002 — Average Rental Yield Dubai](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com)** | [Live website](https://averagerentalyielddubai.com/) | V13 | [Screenshots / metrics / audit](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/tree/main/evidence) | 92% estimated readiness; outcome monitoring pending |
 | SEO-003–SEO-320 | To be registered from the approved inventory | — | — | Planned, not audited |
 
@@ -62,14 +62,14 @@ Click any real screenshot for its source report. All captures are from 16 Decemb
 
 ## Two-site technical smoke audit — 17 December 2026
 
-Run `python3 tools/audit_registered_sites.py` from the repository root. The same read-only audit checks homepage canonical and indexing directives, robots sitemap declaration, one XML sitemap sample, and one selected legacy redirect per registered website.
+Both registered sites passed **five public smoke checks each** in [GitHub Actions run #1](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967). The checks cover the homepage canonical and indexing directives, the robots sitemap declaration, one sitemap sample, exclusion of one legacy URL from that sample, and one sampled redirect.
 
-| Registered site | Result |
+| Registered site | GitHub Actions result |
 |---|---|
-| **SEO-002 — Average Rental Yield Dubai** | All five smoke checks passed. The sitemap contained eight URLs. The sampled legacy request returned HTTP 301 and its target returned HTTP 200. |
-| **SEO-001 — Zenith Developer** | This runner did not verify the homepage canonical, robots declaration, or redirect headers. The sitemap URL returned HTML with HTTP 200, so XML and legacy sitemap membership checks were inconclusive. A separate sitemap request showed an interstitial titled “One moment, please…”. The 16 December browser and XML evidence remains dated to that rehearsal. |
+| **SEO-001 — Zenith Developer** | 5/5. The post sitemap contained three entries and omitted the dated AI article. That article returned HTTP 301, and its replacement returned HTTP 200. |
+| **SEO-002 — Average Rental Yield Dubai** | 5/5. The sitemap contained eight entries and omitted the sampled legacy article, which returned HTTP 301 to a target that returned HTTP 200. |
 
-[Audit script](tools/audit_registered_sites.py) · [Dated JSON result](evidence/2026-12-17-two-site-seo-smoke.json) · [SEO-002 matched-period worksheet](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/outcome-monitoring.md). The outcome window ends on 15 January 2027. Original SEO-001 filenames in the SEO-002 evidence pack retain their historical labels.
+[Permanent GitHub Actions results](evidence/2026-12-17-two-site-github-actions.json) · [Audit script](tools/audit_registered_sites.py) · [Earlier runner observations with an interstitial](evidence/2026-12-17-two-site-seo-smoke.json) · [SEO-002 matched-period worksheet](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/blob/main/evidence/outcome-monitoring.md). The post-release outcome window ends on 15 January 2027. Original SEO-001 filenames in the SEO-002 evidence pack retain their historical labels.
 
 ## End-to-end delivery framework
 
