@@ -1,0 +1,38 @@
+name: Registered sites SEO smoke audit
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/registered-sites-audit.yml'
+      - 'tools/audit_registered_sites.py'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Probe registered public websites
+        run: |
+          result=0
+          python3 tools/audit_registered_sites.py > registered-sites-audit.json || result=$?
+          cat registered-sites-audit.json
+          if [ "$result" -eq 2 ]; then
+            echo "::warning::One or more site checks were inconclusive. See the evidence artifact."
+          fi
+          exit "$result"
+      - name: Upload dated observations
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: registered-sites-audit
+          path: registered-sites-audit.json
+          if-no-files-found: error
+          retention-days: 30
