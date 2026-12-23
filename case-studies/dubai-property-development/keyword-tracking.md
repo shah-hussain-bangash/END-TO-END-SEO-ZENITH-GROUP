@@ -39,3 +39,7 @@ The workbook alone does not prove traffic growth, conversions or the completion 
 Map a selected set of unique queries to canonical landing pages and intent. Pair a fixed reporting window with GSC query/page exports, country and device filters, then record each change and review date. Preserve manual observations separately from Search Console average position.
 
 [Evidence checklist](FOLLOW-UP.md) · [Case-study overview](README.md)
+
+## Search Console evidence added · 23 December 2026
+
+[Inspect the supplied Search Console baseline](search-performance.md): 516 clicks and 135,445 impressions across 22 September–21 December 2026. Selected query rows provide measured period-average positions. This later export does not retrospectively verify the numeric values or observation conditions in the March 2026 manual workbook.

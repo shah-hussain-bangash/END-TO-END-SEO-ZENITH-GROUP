@@ -1,15 +1,25 @@
-# Evidence Needed to Complete the Outcome Story
+# Evidence Status and Next Steps
 
-The audit and keyword records are now documented. The following items would strengthen outcome claims:
+**Updated: 23 December 2026**
 
-| Item to provide | What to include | Why it matters |
+## Received and documented
+
+- [Search Console export analysis and CSV evidence](search-performance.md): 91 dates, 516 clicks and 135,445 impressions, covering 22 September–21 December 2026.
+- Original export filters: Web (text-based), Last 3 months.
+- Daily, country and device totals reconcile; page and query totals are documented separately.
+- Historical PageSpeed report-page images and manual keyword tracking records remain available.
+
+## Still needed
+
+| Item | What to provide | What it establishes |
 |---|---|---|
-| Google Search Console exports | Queries and Pages CSV; exact start/end dates; country/device/search type; comparison period if used | Confirms observed search clicks, impressions and average position within scope |
-| Dated implementation record | Page URL, change made, release/revision date, redacted before/after screenshots | Connects an identified issue to delivered work |
-| Current PageSpeed reports | Same homepage URL; mobile and desktop; saved report links or PDFs; several comparable runs | Establishes current performance and tests repeatability |
-| Ownership summary | Your actual role, dates and tools for each deliverable | Makes individual contribution clear |
-| Campaign attribution, in the private portfolio | Ad IDs, run dates, objective, spend and exported results | Connects a brief to the correct campaign without mixing objectives |
+| Comparable reporting period | Another fixed period with the same filters, or a comparison export | Whether search metrics changed across comparable windows |
+| Dated implementation record | Page URL, actual change, release/revision date and redacted before/after screenshots | Connects delivered work to a specific date and URL |
+| Current PageSpeed reports | Same homepage URL; mobile and desktop; saved reports; comparable repeat runs | Current performance and measurement variation |
+| Ownership summary | Your actual role, contribution dates and tools | Clear individual attribution |
+| Campaign attribution, in the private portfolio | Matching ad IDs, dates, objective, spend and aggregate registration results | Connects the campaign brief to delivered results |
+| Conversion evidence | Aggregate form/CRM events linked to landing pages, with dates | Lead or business impact rather than search clicks alone |
 
-Do not include passwords, verification codes, tokens, customer messages or individual lead contact details. Redact account identifiers from screenshots. Public case studies should use aggregate reporting.
+The received export supports a measured search baseline. It does not by itself establish improvement caused by SEO work, qualified leads, sales or revenue.
 
-Until these items are supplied, implementation, ranking gains, qualified leads and revenue remain unverified.
+Do not include passwords, verification codes, tokens, customer messages or individual lead contact details. Use aggregate reporting and redact account identity from screenshots.

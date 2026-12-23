@@ -1,0 +1,90 @@
+{
+  "source": "User-supplied Google Search Console Performance on Search export",
+  "source_filename": "https___dubaipropertydevelopment.com_-Performance-on-Search-2026-12-23.zip",
+  "original_zip_sha256": "f2c706250ead7e0aea4d234f2d730313901c8d3d34dbabe5d9a01fb04257f1e4",
+  "original_zip_bytes": 19807,
+  "exported_on": "2026-12-23",
+  "data_start": "2026-09-22",
+  "data_end": "2026-12-21",
+  "search_type": "Web (text-based)",
+  "date_filter": "Last 3 months",
+  "property_context": "https://dubaipropertydevelopment.com/",
+  "property_context_basis": "Supplied export filename and page URLs; Filters.csv does not repeat property URL",
+  "publication_scope": "Daily, device, country and filter CSV text; selected 20 commercial query rows and first 9 page rows. Original ZIP and full query table remain unpublished.",
+  "csv_encoding": "UTF-8 text; original UTF-8 BOM removed if present during decoding",
+  "files": [
+    {
+      "name": "Chart.csv",
+      "original_bytes": 2634,
+      "original_sha256": "059d697728625dd2700b93243dab721fbfd5e73124a7b02ff653d4dc571453f3",
+      "rows": 91
+    },
+    {
+      "name": "Queries.csv",
+      "original_bytes": 45913,
+      "original_sha256": "0ee81ed67540ced1d0790c3b0d39fa9a59f065cb3d0602dc78c00f5565f3f116",
+      "rows": 1000
+    },
+    {
+      "name": "Pages.csv",
+      "original_bytes": 19745,
+      "original_sha256": "dbe8c4b1718c1b3fac24bb9107095892e1cd2d9e38e4aba0063929ccd7ff8f26",
+      "rows": 239
+    },
+    {
+      "name": "Countries.csv",
+      "original_bytes": 4127,
+      "original_sha256": "8e93183cf58eace73600afa75a68065eca12a76b12ac5173a14d044245471837",
+      "rows": 179
+    },
+    {
+      "name": "Devices.csv",
+      "original_bytes": 121,
+      "original_sha256": "07d696f01a45ccf03059a15173ad28f2a2d56bb9eae296459d4e589a31cd2fc0",
+      "rows": 3
+    },
+    {
+      "name": "Search appearance.csv",
+      "original_bytes": 77,
+      "original_sha256": "05c889c8ec14119d87c464a2f6a5870034a2688d971000096351181a43658b19",
+      "rows": 1
+    },
+    {
+      "name": "Filters.csv",
+      "original_bytes": 60,
+      "original_sha256": "335d093169630379294c15d230d6ef231bfb8f52e1b5793ba5f539bc393444c1",
+      "rows": 2
+    }
+  ],
+  "reconciliation": {
+    "daily": {
+      "clicks": 516,
+      "impressions": 135445
+    },
+    "countries": {
+      "clicks": 516,
+      "impressions": 135445
+    },
+    "devices": {
+      "clicks": 516,
+      "impressions": 135445
+    },
+    "pages": {
+      "rows": 239,
+      "clicks": 518,
+      "impressions": 146295
+    },
+    "queries": {
+      "rows": 1000,
+      "clicks": 161,
+      "impressions": 100023
+    }
+  },
+  "limitations": [
+    "No comparison period supplied",
+    "No change-level attribution",
+    "Query rows are incomplete relative to property totals",
+    "Page totals use a different aggregation scope",
+    "No conversion, revenue or qualified lead data supplied"
+  ]
+}

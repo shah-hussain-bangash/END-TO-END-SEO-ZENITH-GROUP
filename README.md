@@ -7,10 +7,11 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 | Review goal | Open the evidence | What it establishes |
 |---|---|---|
+| Inspect measured search performance | [Search Console baseline and source CSVs](case-studies/dubai-property-development/search-performance.md) | 516 clicks, 135,445 impressions and 0.38% CTR; 22 Sep–21 Dec 2026 |
 | Inspect a technical audit | [Dubai Property Development performance review](case-studies/dubai-property-development/technical-seo-review.md) | Dated mobile and desktop measurements, including the observed mobile regression |
 | Inspect keyword work | [Keyword research and manual tracking](case-studies/dubai-property-development/keyword-tracking.md) | 1,078 source records with row references; ranking conditions remain unverified |
 | Check source provenance | [Evidence source register](case-studies/dubai-property-development/evidence/source-register.json) | Original filenames, hashes and publication scope |
-| Supply the next evidence | [Outcome evidence checklist](case-studies/dubai-property-development/FOLLOW-UP.md) | Search Console exports, implementation dates and comparable retests |
+| Supply the next evidence | [Outcome evidence checklist](case-studies/dubai-property-development/FOLLOW-UP.md) | Search Console baseline received; implementation dates and comparable retests remain open |
 
 **For a quick review:** inspect the performance table, open one original report-page image, then sample the keyword CSV. For implemented optimization results, continue to **SEO-002** below. Historical audit records and manual keyword values are presented separately from verified implementation outcomes.
 

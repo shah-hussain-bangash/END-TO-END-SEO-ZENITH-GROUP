@@ -4,14 +4,21 @@
 Website: [dubaipropertydevelopment.com](https://dubaipropertydevelopment.com/) · Registry: **SEO-003**  
 Evidence reviewed: **23 December 2026**
 
-This collection turns historical working documents into two inspectable SEO case studies. It shows the audit, the tracking records and their limitations. Implementation and business impact are only claimed where supporting evidence exists.
+This collection turns historical working documents into an inspectable audit, keyword inventory and search-performance baseline. It shows the audit, the tracking records and their limitations. Implementation and business impact are only claimed where supporting evidence exists.
 
 | Case study | Inspect the work | Evidence status |
 |---|---|---|
+| Google Search performance | [Search Console results](search-performance.md) | 516 clicks and 135,445 impressions; 22 Sep–21 Dec 2026 |
 | Technical SEO review and performance diagnosis | [Audit case study](technical-seo-review.md) | Eight rendered pages from four historical PageSpeed reports; issue-review source recorded |
 | Keyword research and manual tracking | [Keyword case study](keyword-tracking.md) | 1,078 source records; 1,025 distinct keyword strings after case folding |
 | Evidence provenance | [Source register](evidence/source-register.json) | Original filenames and SHA-256 hashes |
 | Close the evidence gaps | [Evidence checklist](FOLLOW-UP.md) | GSC exports, dated changes and matched retests needed |
+
+## Google Search evidence received
+
+**516 clicks · 135,445 impressions · 0.38% CTR** across 22 September–21 December 2026. Daily, country and device totals reconcile. [Inspect the CSV evidence and scope](search-performance.md).
+
+![Monthly clicks derived from the supplied Search Console CSV](evidence/gsc-2026-12-23/monthly-clicks.svg)
 
 ## Featured visual evidence
 
