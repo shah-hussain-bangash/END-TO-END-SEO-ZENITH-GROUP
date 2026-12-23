@@ -1,0 +1,30 @@
+# Dubai Property Development | SEO Evidence Case Studies
+
+**Shah Hussain Bangash · Zenith Group work portfolio**  
+Website: [dubaipropertydevelopment.com](https://dubaipropertydevelopment.com/) · Registry: **SEO-003**  
+Evidence reviewed: **23 December 2026**
+
+This collection turns historical working documents into two inspectable SEO case studies. It shows the audit, the tracking records and their limitations. Implementation and business impact are only claimed where supporting evidence exists.
+
+| Case study | Inspect the work | Evidence status |
+|---|---|---|
+| Technical SEO review and performance diagnosis | [Audit case study](technical-seo-review.md) | Eight rendered pages from four historical PageSpeed reports; issue-review source recorded |
+| Keyword research and manual tracking | [Keyword case study](keyword-tracking.md) | 1,078 source records; 1,025 distinct keyword strings after case folding |
+| Evidence provenance | [Source register](evidence/source-register.json) | Original filenames and SHA-256 hashes |
+| Close the evidence gaps | [Evidence checklist](FOLLOW-UP.md) | GSC exports, dated changes and matched retests needed |
+
+## Featured visual evidence
+
+**29 November 2025 mobile audit: performance 49/100.** This is historical lab evidence; it does not establish present-day performance.
+
+![Historical mobile PageSpeed report showing performance 49](evidence/pagespeed-2025-11-29-mobile-page-1.png)
+
+[Inspect the measured loading metrics](evidence/pagespeed-2025-11-29-mobile-page-2.png) · [Inspect the desktop report](evidence/pagespeed-2025-11-29-desktop-page-1.png)
+
+## Contribution and proof
+
+The portfolio owner identifies this collection as his Zenith Group work. The files demonstrate documented audit and tracking activity. They do not independently establish sole authorship, the implementation date of a fix, verified Google rankings, lead quality or attributable revenue.
+
+The separate agent-registration campaign brief is maintained in the private content portfolio. Campaign planning is not counted as measured SEO impact.
+
+[Back to the SEO portfolio](../../README.md)

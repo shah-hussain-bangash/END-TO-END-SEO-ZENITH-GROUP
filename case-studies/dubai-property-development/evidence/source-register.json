@@ -1,0 +1,44 @@
+{
+  "reviewed_on": "2026-12-23",
+  "site": "https://dubaipropertydevelopment.com/",
+  "registry_id": "SEO-003",
+  "publication_scope": "Reviewed historical report-page images and extracted keyword records; original files unchanged.",
+  "sources": [
+    {
+      "source_file": "Site Audit\\Current Issues\\Current Issues in Website.docx",
+      "bytes": 297123,
+      "sha256": "cef562dfcf3cc2734b442f2cfd5297a1cb39362c22e6e7e4de186c37d24cdc9e",
+      "scope": "Text observations summarized; not implementation proof"
+    },
+    {
+      "source_file": "Daily Reports\\SEO Keywords Ranking Report\\Final Reports Keywords Ranking\\DPD SEO Keywords List  17-03-2026.xlsx",
+      "bytes": 42936,
+      "sha256": "ea4e130bba3a44e52250bb89da86337454fc22dea40200c6a30d182f80a46cd3",
+      "scope": "Numbered B/C keyword records extracted to CSV; numeric values unverified as rankings"
+    },
+    {
+      "source_file": "Site Audit\\PageSpeed Insights Mobile & Desktop\\PageSpeed Insights Mobile.pdf",
+      "bytes": 714331,
+      "sha256": "c40f6840192e78e6f35d986ca2d3d5dc2f0be23869940ec466544f1ba0f776a7",
+      "scope": "Only first two pages visually reviewed and published as PNG excerpts"
+    },
+    {
+      "source_file": "Site Audit\\PageSpeed Insights Mobile & Desktop\\PageSpeed Insights Desktop.pdf",
+      "bytes": 855166,
+      "sha256": "16d6535c0df8cbdb84554127d8cebd707701429bcc1fe240b76afeed7afd8dc4",
+      "scope": "Only first two pages visually reviewed and published as PNG excerpts"
+    },
+    {
+      "source_file": "Page Speed Improvement\\Speed Website Pages\\Mobile Speed Website\\PageSpeed Insights.pdf",
+      "bytes": 379310,
+      "sha256": "337076762002848aa1e5506b531a6111053e302e89326b36d1374d5164df70b0",
+      "scope": "Only first two pages visually reviewed and published as PNG excerpts"
+    },
+    {
+      "source_file": "Page Speed Improvement\\Speed Website Pages\\Desktop Speed Website\\PageSpeed Insights.pdf",
+      "bytes": 390929,
+      "sha256": "421d46053aa013d9ecbaf58906b8a7715a51c5f8ff5579a413f510249ed27307",
+      "scope": "Only first two pages visually reviewed and published as PNG excerpts"
+    }
+  ]
+}

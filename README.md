@@ -112,3 +112,9 @@ This portfolio is designed to support a UAE enterprise digital/SEO engineering c
 ## Publication principles
 
 Only public, sanitized evidence is included. No internal accounts, credentials, confidential client data or private dashboards are published. No invented projects, paid-link schemes, guaranteed rankings or inflated performance claims. All dates and test evidence are explicitly scoped.
+
+## Historical working evidence: Dubai Property Development
+
+[**Inspect the SEO-003 audit and keyword case studies →**](case-studies/dubai-property-development/README.md)
+
+Includes eight PageSpeed report-page images from November 2025, a source register, and 1,078 manual keyword records dated 17 March 2026. Mobile performance was 67 on 23 November and 49 on 29 November; no recovery or verified ranking gain is claimed. See the case studies for dates, scope and evidence still required.
