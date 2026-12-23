@@ -3,6 +3,17 @@
 
 A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study, one active implementation project and one initial baseline project. Other websites will be added after their identities and evidence are verified.
 
+## Recent case studies · 23 December 2026
+
+| Review goal | Open the evidence | What it establishes |
+|---|---|---|
+| Inspect a technical audit | [Dubai Property Development performance review](case-studies/dubai-property-development/technical-seo-review.md) | Dated mobile and desktop measurements, including the observed mobile regression |
+| Inspect keyword work | [Keyword research and manual tracking](case-studies/dubai-property-development/keyword-tracking.md) | 1,078 source records with row references; ranking conditions remain unverified |
+| Check source provenance | [Evidence source register](case-studies/dubai-property-development/evidence/source-register.json) | Original filenames, hashes and publication scope |
+| Supply the next evidence | [Outcome evidence checklist](case-studies/dubai-property-development/FOLLOW-UP.md) | Search Console exports, implementation dates and comparable retests |
+
+**For a quick review:** inspect the performance table, open one original report-page image, then sample the keyword CSV. For implemented optimization results, continue to **SEO-002** below. Historical audit records and manual keyword values are presented separately from verified implementation outcomes.
+
 ## My contribution
 
 I audited Search Console baselines and legacy URLs, prioritized redirect and sitemap repairs, and documented verification on both sites. For Average Rental Yield Dubai, I optimized frontend assets and automated public checks for canonical pages and legacy redirects. The documented mobile Lighthouse test improved from **89 to 99** and lab LCP from **3.7 s to 2.0 s**. [Zenith implementation log](https://github.com/shah-hussain-bangash/zenithdeveloper.com/blob/main/docs/implementation-log.md) · [Rental Yield audit run](https://github.com/shah-hussain-bangash/averagerentalyielddubai.com/actions/runs/49772745013)
