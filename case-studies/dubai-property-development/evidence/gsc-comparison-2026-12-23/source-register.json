@@ -1,0 +1,86 @@
+{
+  "reviewed_on": "2026-12-23",
+  "earlier": {
+    "source_filename": "https___dubaipropertydevelopment.com_-Performance-on-Search-2026-12-23 (1).zip",
+    "zip_sha256": "1066f9cdced67ba19e3e53bf77ad887c1f1eef94f162080765d9edf5b1acb4d9",
+    "zip_bytes": 21350,
+    "start": "2026-06-23",
+    "end": "2026-09-21",
+    "days": 91,
+    "files": [
+      {
+        "name": "Chart.csv",
+        "original_sha256": "f5233bd7c1b4d84a1d265cd495713fe992db9857b523fdebc11b53a10388b520",
+        "original_bytes": 2678,
+        "rows": 91
+      },
+      {
+        "name": "Queries.csv",
+        "original_sha256": "dc24f88c002dafd0c9c9a87c1e4f99a17d9a58c1cd223f3154b29fad2f986ed7",
+        "original_bytes": 46972,
+        "rows": 1000
+      },
+      {
+        "name": "Pages.csv",
+        "original_sha256": "7461a67e0f2ad2e0f6da4750158150ce9cc1eef93df9f39c55ac663d96885126",
+        "original_bytes": 23045,
+        "rows": 279
+      },
+      {
+        "name": "Countries.csv",
+        "original_sha256": "85bb94bd8302a0182477a6a9b329a173abd1cba399b0b4601e1603be552709a0",
+        "original_bytes": 4501,
+        "rows": 194
+      },
+      {
+        "name": "Devices.csv",
+        "original_sha256": "74c5db604a5d8eb18ac401cf8c17d11718e78ce57e09704c4c0b57fa05bc98e8",
+        "original_bytes": 123,
+        "rows": 3
+      },
+      {
+        "name": "Search appearance.csv",
+        "original_sha256": "7d1ec12ec8692b4b3346a49c4e016f6bb20e5a4f327fcc34604d73c7cf04be51",
+        "original_bytes": 81,
+        "rows": 1
+      },
+      {
+        "name": "Filters.csv",
+        "original_sha256": "ff74d2b14e7248dce3692a2a488e4d1dbd0bb4c9d8980f1d262c5a7c9cdc82ee",
+        "original_bytes": 74,
+        "rows": 2
+      }
+    ]
+  },
+  "later": {
+    "zip_sha256": "f2c706250ead7e0aea4d234f2d730313901c8d3d34dbabe5d9a01fb04257f1e4",
+    "start": "2026-09-22",
+    "end": "2026-12-21",
+    "days": 91,
+    "evidence": "../gsc-2026-12-23/source-register.json"
+  },
+  "filters": "Same exported Web (text-based) search type; no country, device, page or query filter recorded in either Filters.csv",
+  "metrics": {
+    "earlierClicks": 757,
+    "laterClicks": 516,
+    "clickChange": -241,
+    "clickChangePercent": -31.836195508586528,
+    "earlierImpressions": 164764,
+    "laterImpressions": 135445,
+    "impressionChange": -29319,
+    "impressionChangePercent": -17.794542497147436,
+    "earlierCTRPercent": 0.45944502439853363,
+    "laterCTRPercent": 0.38096644394403634,
+    "ctrChangePercentagePoints": -0.0784785804544973
+  },
+  "publication_scope": "Earlier daily/country/device/filter CSV text; selected matched page/query rows; original ZIP and full query table unpublished",
+  "encoding": "UTF-8; decoded source CSV BOM removed if present",
+  "screenshot": "Reviewed in chat as supporting context; not published because it includes browser/account details",
+  "limitations": [
+    "Consecutive equal-length periods are not seasonal controls",
+    "No dated intervention establishes causality",
+    "Absence from an exported top-row table is not treated as zero",
+    "Page and property totals are not interchangeable",
+    "No conversions or revenue supplied"
+  ]
+}

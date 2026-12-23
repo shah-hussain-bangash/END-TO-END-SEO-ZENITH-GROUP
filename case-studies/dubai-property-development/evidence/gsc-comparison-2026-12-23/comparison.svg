@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Two 91-day periods: search performance decreased</title><desc id="desc">Earlier 23 June to 21 September 2026: 757 clicks and 164764 impressions. Later 22 September to 21 December 2026: 516 clicks and 135445 impressions. Clicks down 31.8 percent; impressions down 17.8 percent. Panels have independent zero-based scales.</desc>
+<rect width="960" height="420" rx="16" fill="#0f172a"/><g font-family="Arial,sans-serif" fill="#f8fafc"><text x="32" y="42" font-size="25" font-weight="700">Search performance · equal 91-day periods</text>
+<rect x="34" y="64" width="14" height="14" fill="#38bdf8"/><text x="58" y="77" font-size="14">Earlier: 23 Jun–21 Sep</text><rect x="322" y="64" width="14" height="14" fill="#f59e0b"/><text x="346" y="77" font-size="14">Later: 22 Sep–21 Dec 2026</text>
+<text x="235" y="122" font-size="22" text-anchor="middle">Clicks · −31.8%</text><text x="716" y="122" font-size="22" text-anchor="middle">Impressions · −17.8%</text>
+<path d="M56 330H422 M537 330H903" stroke="#94a3b8"/>
+<rect x="100" y="160" width="100" height="170" fill="#38bdf8"/><rect x="270" y="214.1215323645971" width="100" height="115.8784676354029" fill="#f59e0b"/>
+<text x="150" y="149" text-anchor="middle" font-size="20">757</text><text x="320" y="203.1215323645971" text-anchor="middle" font-size="20">516</text>
+<rect x="580" y="160" width="100" height="170" fill="#38bdf8"/><rect x="750" y="190.25072224515065" width="100" height="139.74927775484935" fill="#f59e0b"/>
+<text x="630" y="149" text-anchor="middle" font-size="20">164,764</text><text x="800" y="179.25072224515065" text-anchor="middle" font-size="20">135,445</text>
+<text x="150" y="354" text-anchor="middle">Earlier</text><text x="320" y="354" text-anchor="middle">Later</text><text x="630" y="354" text-anchor="middle">Earlier</text><text x="800" y="354" text-anchor="middle">Later</text>
+<text x="32" y="394" font-size="14" fill="#cbd5e1">Derived from supplied CSVs. Separate scales. Observed change does not establish cause.</text></g></svg>

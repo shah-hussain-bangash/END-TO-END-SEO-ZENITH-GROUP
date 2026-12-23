@@ -5,6 +5,12 @@
 **Data period:** 22 September–21 December 2026 inclusive, **91 daily records**  
 **Search type:** Web (text-based) · **Date filter:** Last 3 months
 
+## Comparison evidence now available
+
+[**Inspect the two-period comparison and investigation plan →**](search-comparison.md)
+
+The earlier 91-day period recorded 757 clicks and 164,764 impressions. This report's later period recorded 516 and 135,445: **clicks decreased 31.8%; impressions decreased 17.8%**. This report retains the later-period baseline and original scope below.
+
 ## Evidence-backed search baseline
 
 | Metric | Value | Method |

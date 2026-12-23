@@ -7,6 +7,7 @@ A public, evidence-first portfolio of an enterprise-scale website SEO program, d
 
 | Review goal | Open the evidence | What it establishes |
 |---|---|---|
+| Inspect the trend investigation | [Two-period search comparison](case-studies/dubai-property-development/search-comparison.md) | Two equal 91-day periods; clicks −31.8%, impressions −17.8%; follow-up plan documented |
 | Inspect measured search performance | [Search Console baseline and source CSVs](case-studies/dubai-property-development/search-performance.md) | 516 clicks, 135,445 impressions and 0.38% CTR; 22 Sep–21 Dec 2026 |
 | Inspect a technical audit | [Dubai Property Development performance review](case-studies/dubai-property-development/technical-seo-review.md) | Dated mobile and desktop measurements, including the observed mobile regression |
 | Inspect keyword work | [Keyword research and manual tracking](case-studies/dubai-property-development/keyword-tracking.md) | 1,078 source records with row references; ranking conditions remain unverified |

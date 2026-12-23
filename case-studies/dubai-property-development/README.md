@@ -8,6 +8,7 @@ This collection turns historical working documents into an inspectable audit, ke
 
 | Case study | Inspect the work | Evidence status |
 |---|---|---|
+| Two-period search comparison | [Comparison and investigation priorities](search-comparison.md) | Two 91-day exports; clicks −31.8%, impressions −17.8%; cause not established |
 | Google Search performance | [Search Console results](search-performance.md) | 516 clicks and 135,445 impressions; 22 Sep–21 Dec 2026 |
 | Technical SEO review and performance diagnosis | [Audit case study](technical-seo-review.md) | Eight rendered pages from four historical PageSpeed reports; issue-review source recorded |
 | Keyword research and manual tracking | [Keyword case study](keyword-tracking.md) | 1,078 source records; 1,025 distinct keyword strings after case folding |
