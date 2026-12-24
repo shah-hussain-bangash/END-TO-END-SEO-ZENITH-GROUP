@@ -47,11 +47,17 @@ The Top 50 page has the largest negative click change among URLs present in both
 
 Average positions are period aggregates across report conditions. A larger value means a lower average result position for that query; it is not a fixed current rank. These unfiltered query records do not establish which landing page received each query's clicks.
 
+## Page-filtered follow-up · 24 December 2026
+
+[**Inspect the Top 50 developers page investigation →**](top-50-page-investigation.md)
+
+The page-filtered export confirms 310 → 129 clicks and 18,980 → 7,790 impressions. Its largest visible query click loss is for “top 20 developers in uae” (43 → 5). The country/device/query table totals disagree with the page row; the follow-up preserves this limitation rather than allocating the full page loss to a dimension. No completed fix or causal explanation is claimed.
+
 ## Investigation plan
 
 | Priority | Evidence-led action | Acceptance evidence | Status |
 |---|---|---|---|
-| 1 | Inspect the Top 50 page in Search Console: compare queries, countries and devices; check URL indexing/canonical status and dated revisions | Filtered exports, inspection result and change log | Proposed; not implemented |
+| 1 | Inspect the Top 50 page in Search Console: compare queries, countries and devices; check URL indexing/canonical status and dated revisions | Filtered exports, inspection result and change log | Filtered export analyzed; reconciliation, URL Inspection and change log still open; no fix implemented |
 | 2 | Investigate the Top 20 page's combination of higher impressions and fewer clicks; inspect intent, query mix and search presentation | Query-to-page comparison and approved content changes | Proposed; not implemented |
 | 3 | Review mobile separately: device clicks fell from 316 to 149, versus desktop 439 to 361 | Matched device/page/query reports and current mobile tests | Proposed; not implemented |
 | 4 | Study the contractor-list and complete-list pages' gains before reusing any content approach | Verified page comparison and content/revision review | Proposed; not implemented |

@@ -3,10 +3,11 @@
 
 A public, evidence-first portfolio of an enterprise-scale website SEO program, designed for technical recruiters, digital transformation leaders and SEO teams in the UAE. The stated program scope is **320 websites**; this publication contains one verified implementation case study, one active implementation project and one initial baseline project. Other websites will be added after their identities and evidence are verified.
 
-## Recent case studies · 23 December 2026
+## Recent case studies · 24 December 2026
 
 | Review goal | Open the evidence | What it establishes |
 |---|---|---|
+| Inspect a page-level investigation | [Top 50 developers page](case-studies/dubai-property-development/top-50-page-investigation.md) | Clicks 310 → 129; exact-date query evidence and unresolved breakdown limits |
 | Inspect the trend investigation | [Two-period search comparison](case-studies/dubai-property-development/search-comparison.md) | Two equal 91-day periods; clicks −31.8%, impressions −17.8%; follow-up plan documented |
 | Inspect measured search performance | [Search Console baseline and source CSVs](case-studies/dubai-property-development/search-performance.md) | 516 clicks, 135,445 impressions and 0.38% CTR; 22 Sep–21 Dec 2026 |
 | Inspect a technical audit | [Dubai Property Development performance review](case-studies/dubai-property-development/technical-seo-review.md) | Dated mobile and desktop measurements, including the observed mobile regression |

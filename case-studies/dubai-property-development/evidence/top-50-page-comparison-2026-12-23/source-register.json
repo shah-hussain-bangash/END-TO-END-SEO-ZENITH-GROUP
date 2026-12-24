@@ -1,0 +1,77 @@
+{
+  "prepared_on": "2026-12-24",
+  "exported_on": "2026-12-23",
+  "source_filename": "https___dubaipropertydevelopment.com_-Performance-on-Search-2026-12-23 (4).zip",
+  "zip_sha256": "0b9f2a013f75ca7133f0a3f76270f6c40d5495441384aca53db1aa58fd5ea395",
+  "zip_bytes": 11268,
+  "website": "https://dubaipropertydevelopment.com/",
+  "page": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+  "earlier": {
+    "start": "2026-06-23",
+    "end": "2026-09-21",
+    "days": 91
+  },
+  "later": {
+    "start": "2026-09-22",
+    "end": "2026-12-21",
+    "days": 91
+  },
+  "date_validation": "Both exact period labels are present in exported metric column headers; Filters.csv records earlier date window and page URL.",
+  "sources": [
+    {
+      "name": "Queries.csv",
+      "sha256": "2364e690babd9be6aa2f193e31218f9bcf4d07e95162c907c3f4dd3fa98caeda",
+      "rows": 745
+    },
+    {
+      "name": "Pages.csv",
+      "sha256": "f7ad8fad177dbdbd6448c5fc14fff2a4171fae3a9723e7343310d636bdca2560",
+      "rows": 1
+    },
+    {
+      "name": "Countries.csv",
+      "sha256": "b8f49161aa32becb38e6630b5ed9c2d434c14bcfbad04f08f0f460145673da68",
+      "rows": 97
+    },
+    {
+      "name": "Devices.csv",
+      "sha256": "22a5dddaf105a910ee4b4d41fef03a331646d2725e3f546e0c0fa51f15539fb1",
+      "rows": 3
+    },
+    {
+      "name": "Search appearance.csv",
+      "sha256": "eed9ceafb9193e5e3d034f5897ad992bc851f1998204cd98f0b0f6873fbfc8b2",
+      "rows": 0
+    },
+    {
+      "name": "Filters.csv",
+      "sha256": "88bf7f2d682386965683e88f2184ccbc1cb30c95ab236d686bc5d029f2ba5b62",
+      "rows": 3
+    }
+  ],
+  "publication_scope": "Page, country, device and filter tables; six selected commercial query records. Full query table, original ZIP and account screenshots excluded.",
+  "reconciliation": {
+    "page": {
+      "earlierClicks": 310,
+      "laterClicks": 129,
+      "earlierImpressions": 18980,
+      "laterImpressions": 7790
+    },
+    "eachOfQueryCountryDeviceTables": {
+      "earlierClicks": 174,
+      "laterClicks": 88,
+      "earlierImpressions": 15288,
+      "laterImpressions": 6773
+    }
+  },
+  "limitation": "The dimension-table totals disagree with the page row. Preserve values without scaling or imputing missing data; cause not established.",
+  "supporting_recent_export": {
+    "source_filename": "https___dubaipropertydevelopment.com_-Performance-on-Search-2026-12-23 (3).zip",
+    "zip_sha256": "9407ff2d92451958a780041b3f95ab062df7c14629246256a2da3a84bd0aa298",
+    "zip_bytes": 5532,
+    "date_start": "2026-09-22",
+    "date_end": "2026-12-21",
+    "page_clicks": 129,
+    "device_and_country_click_sum": 88
+  }
+}
