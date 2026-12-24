@@ -65,6 +65,10 @@ The sitemap's Top 50 lastmod is **2026-12-23T12:42:27+00:00**, which is after th
 
 Today's HTML cannot establish what visitors or Google saw during the earlier windows. These current observations therefore do not explain the historical **310 → 129** click change. The root cause and any recovery remain unverified.
 
+## Inventory comparison completed
+
+[Inspect the 50-row reconciliation draft](developer-inventory-reconciliation.md). The desktop and mobile numbered guide lists match each other. Thirteen positions match the directory cards ignoring case; 37 differ in label or entry. The draft separates observed name differences from identity assumptions and includes the complete CSV and implementation checklist. It has not been applied to the website.
+
 ## Prioritized action list
 
 | Priority | Action | Acceptance evidence | Current status |

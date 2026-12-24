@@ -1,0 +1,436 @@
+{
+  "observed_on": "2026-12-24",
+  "source_url": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+  "source_html_sha256": "14b7eae301bf765183aaa0f5084ee3ff70011d88f86cd8ce9c43948f64abcc50",
+  "method": "Read-only public HTTP GET; article h3 labels and page-labelled official links extracted; sequential numbered text nodes 1–50 extracted from dj-wide and dj-phone containers.",
+  "counts": {
+    "directory": 50,
+    "desktop": 50,
+    "mobile": 50,
+    "matchingPositionsIgnoringCase": 13,
+    "positionsWithDifferentLabelsOrEntries": 37
+  },
+  "desktop_mobile_lists_identical": true,
+  "classification": "Case-insensitive exact text comparison only. Name differences are not automatically different legal entities or content errors.",
+  "reference_inventory": "Current directory-card names/order as a draft editorial baseline, not an independent company ranking or verified legal entity registry.",
+  "external_links_followed": false,
+  "original_html_published": false,
+  "website_modified": false,
+  "guide_entries": [
+    {
+      "variant": "dj-wide",
+      "entries": [
+        {
+          "position": 1,
+          "name": "Emaar Properties"
+        },
+        {
+          "position": 2,
+          "name": "DAMAC Properties"
+        },
+        {
+          "position": 3,
+          "name": "Nakheel Properties"
+        },
+        {
+          "position": 4,
+          "name": "Sobha Realty"
+        },
+        {
+          "position": 5,
+          "name": "Meraas"
+        },
+        {
+          "position": 6,
+          "name": "Dubai Properties"
+        },
+        {
+          "position": 7,
+          "name": "Binghatti Developers"
+        },
+        {
+          "position": 8,
+          "name": "Danube Properties"
+        },
+        {
+          "position": 9,
+          "name": "Zenith Developer"
+        },
+        {
+          "position": 10,
+          "name": "Tiger Group"
+        },
+        {
+          "position": 11,
+          "name": "Select Group"
+        },
+        {
+          "position": 12,
+          "name": "MAG Lifestyle Development"
+        },
+        {
+          "position": 13,
+          "name": "Union Properties"
+        },
+        {
+          "position": 14,
+          "name": "Azizi Developments"
+        },
+        {
+          "position": 15,
+          "name": "Deyaar Development"
+        },
+        {
+          "position": 16,
+          "name": "Al Barari Developers"
+        },
+        {
+          "position": 17,
+          "name": "Seven Tides"
+        },
+        {
+          "position": 18,
+          "name": "Revi Real Estate"
+        },
+        {
+          "position": 19,
+          "name": "AYS Developers"
+        },
+        {
+          "position": 20,
+          "name": "Fakhruddin Properties"
+        },
+        {
+          "position": 21,
+          "name": "Oberoi Developers – Dubai Projects"
+        },
+        {
+          "position": 22,
+          "name": "Imtiaz Developments"
+        },
+        {
+          "position": 23,
+          "name": "Samana Developers"
+        },
+        {
+          "position": 24,
+          "name": "Al Futtaim Real Estate"
+        },
+        {
+          "position": 25,
+          "name": "Nshama"
+        },
+        {
+          "position": 26,
+          "name": "Pantheon Development"
+        },
+        {
+          "position": 27,
+          "name": "Aqua Properties"
+        },
+        {
+          "position": 28,
+          "name": "Aces Property Development"
+        },
+        {
+          "position": 29,
+          "name": "ASAS Holding (Rose Homes Investment)"
+        },
+        {
+          "position": 30,
+          "name": "SP International Property Developers"
+        },
+        {
+          "position": 31,
+          "name": "Plazzo Development Real Estate"
+        },
+        {
+          "position": 32,
+          "name": "Forum Group"
+        },
+        {
+          "position": 33,
+          "name": "Invest Group Overseas"
+        },
+        {
+          "position": 34,
+          "name": "Luxury Living Investments"
+        },
+        {
+          "position": 35,
+          "name": "Time Properties"
+        },
+        {
+          "position": 36,
+          "name": "Tanmiyat Global Real Estate"
+        },
+        {
+          "position": 37,
+          "name": "ANK Developers"
+        },
+        {
+          "position": 38,
+          "name": "Wasl Asset Management Group"
+        },
+        {
+          "position": 39,
+          "name": "Dar Global"
+        },
+        {
+          "position": 40,
+          "name": "Reportage Properties"
+        },
+        {
+          "position": 41,
+          "name": "IFA Hotels & Resorts"
+        },
+        {
+          "position": 42,
+          "name": "Eagle Hills"
+        },
+        {
+          "position": 43,
+          "name": "Alef Group"
+        },
+        {
+          "position": 44,
+          "name": "City Developments"
+        },
+        {
+          "position": 45,
+          "name": "Alta Real Estate"
+        },
+        {
+          "position": 46,
+          "name": "Palma Holding"
+        },
+        {
+          "position": 47,
+          "name": "NSHAMA"
+        },
+        {
+          "position": 48,
+          "name": "Vincitore Real Estate Development"
+        },
+        {
+          "position": 49,
+          "name": "Binghatti Architects & Developers (Distinct Branding)"
+        },
+        {
+          "position": 50,
+          "name": "Passo Developments"
+        }
+      ]
+    },
+    {
+      "variant": "dj-phone",
+      "entries": [
+        {
+          "position": 1,
+          "name": "Emaar Properties"
+        },
+        {
+          "position": 2,
+          "name": "DAMAC Properties"
+        },
+        {
+          "position": 3,
+          "name": "Nakheel Properties"
+        },
+        {
+          "position": 4,
+          "name": "Sobha Realty"
+        },
+        {
+          "position": 5,
+          "name": "Meraas"
+        },
+        {
+          "position": 6,
+          "name": "Dubai Properties"
+        },
+        {
+          "position": 7,
+          "name": "Binghatti Developers"
+        },
+        {
+          "position": 8,
+          "name": "Danube Properties"
+        },
+        {
+          "position": 9,
+          "name": "Zenith Developer"
+        },
+        {
+          "position": 10,
+          "name": "Tiger Group"
+        },
+        {
+          "position": 11,
+          "name": "Select Group"
+        },
+        {
+          "position": 12,
+          "name": "MAG Lifestyle Development"
+        },
+        {
+          "position": 13,
+          "name": "Union Properties"
+        },
+        {
+          "position": 14,
+          "name": "Azizi Developments"
+        },
+        {
+          "position": 15,
+          "name": "Deyaar Development"
+        },
+        {
+          "position": 16,
+          "name": "Al Barari Developers"
+        },
+        {
+          "position": 17,
+          "name": "Seven Tides"
+        },
+        {
+          "position": 18,
+          "name": "Revi Real Estate"
+        },
+        {
+          "position": 19,
+          "name": "AYS Developers"
+        },
+        {
+          "position": 20,
+          "name": "Fakhruddin Properties"
+        },
+        {
+          "position": 21,
+          "name": "Oberoi Developers – Dubai Projects"
+        },
+        {
+          "position": 22,
+          "name": "Imtiaz Developments"
+        },
+        {
+          "position": 23,
+          "name": "Samana Developers"
+        },
+        {
+          "position": 24,
+          "name": "Al Futtaim Real Estate"
+        },
+        {
+          "position": 25,
+          "name": "Nshama"
+        },
+        {
+          "position": 26,
+          "name": "Pantheon Development"
+        },
+        {
+          "position": 27,
+          "name": "Aqua Properties"
+        },
+        {
+          "position": 28,
+          "name": "Aces Property Development"
+        },
+        {
+          "position": 29,
+          "name": "ASAS Holding (Rose Homes Investment)"
+        },
+        {
+          "position": 30,
+          "name": "SP International Property Developers"
+        },
+        {
+          "position": 31,
+          "name": "Plazzo Development Real Estate"
+        },
+        {
+          "position": 32,
+          "name": "Forum Group"
+        },
+        {
+          "position": 33,
+          "name": "Invest Group Overseas"
+        },
+        {
+          "position": 34,
+          "name": "Luxury Living Investments"
+        },
+        {
+          "position": 35,
+          "name": "Time Properties"
+        },
+        {
+          "position": 36,
+          "name": "Tanmiyat Global Real Estate"
+        },
+        {
+          "position": 37,
+          "name": "ANK Developers"
+        },
+        {
+          "position": 38,
+          "name": "Wasl Asset Management Group"
+        },
+        {
+          "position": 39,
+          "name": "Dar Global"
+        },
+        {
+          "position": 40,
+          "name": "Reportage Properties"
+        },
+        {
+          "position": 41,
+          "name": "IFA Hotels & Resorts"
+        },
+        {
+          "position": 42,
+          "name": "Eagle Hills"
+        },
+        {
+          "position": 43,
+          "name": "Alef Group"
+        },
+        {
+          "position": 44,
+          "name": "City Developments"
+        },
+        {
+          "position": 45,
+          "name": "Alta Real Estate"
+        },
+        {
+          "position": 46,
+          "name": "Palma Holding"
+        },
+        {
+          "position": 47,
+          "name": "NSHAMA"
+        },
+        {
+          "position": 48,
+          "name": "Vincitore Real Estate Development"
+        },
+        {
+          "position": 49,
+          "name": "Binghatti Architects & Developers (Distinct Branding)"
+        },
+        {
+          "position": 50,
+          "name": "Passo Developments"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "CSS visibility not checked",
+    "Official company identities and profile descriptions not independently verified",
+    "Source comparison is current and does not establish historical ranking cause"
+  ]
+}
