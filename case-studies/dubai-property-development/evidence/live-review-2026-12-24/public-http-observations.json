@@ -1,0 +1,158 @@
+{
+  "captured_at_utc": "2026-12-24T05:53:34.567436+00:00",
+  "captured_on_dubai": "2026-12-24",
+  "method": "Read-only HTTP GET and static HTML parsing with requests and BeautifulSoup; no authenticated browser, CMS edit, performance test or Google URL Inspection.",
+  "pages": [
+    {
+      "requested_url": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+      "final_url": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+      "status": 200,
+      "redirects": [],
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "body_sha256": "13c4c47040b2c18d726e15c67124b79870f8d2f201658909e78232643c6780c4",
+      "body_bytes": 361037,
+      "title": "Top 50 Real Estate Developers In Dubai | Projects & Profiles",
+      "description": [
+        "Compare 50 Dubai real estate developers by project and community. Find official websites, available brochures and practical shortlist criteria."
+      ],
+      "robots_meta": [
+        {
+          "name": "robots",
+          "content": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        }
+      ],
+      "canonical": [
+        "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/"
+      ],
+      "h1": [
+        "Top 50 Property Developers in Dubai Complete Investor Guide"
+      ],
+      "content_container": "[document]",
+      "article_element_count": 50,
+      "images": {
+        "total": 117,
+        "missing_alt_attribute": 0,
+        "empty_alt": 17
+      },
+      "links_to_other_audited_page": [
+        {
+          "text": "Top 20 developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "Investor guide ↓",
+          "href": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/#original-guide"
+        },
+        {
+          "text": "shortlist of 20 Dubai developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "shortlist of 20 Dubai developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "Top developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "Top 50 developers",
+          "href": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/"
+        }
+      ],
+      "time_elements": [
+        {
+          "datetime": "2026-02-05",
+          "text": "05 Feb 2026"
+        }
+      ],
+      "structured_data_summary": [
+        {
+          "valid_json": true,
+          "types": [
+            "BreadcrumbList"
+          ],
+          "scope": "JSON parsing and type inventory only; not rich-result eligibility"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://dubaipropertydevelopment.com/top-20-developers/",
+      "final_url": "https://dubaipropertydevelopment.com/top-20-developers/",
+      "status": 200,
+      "redirects": [],
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "body_sha256": "3ed2470dd6a14de7e1291001aed5abc7d12e837378bb84e078473fe0f017a8bf",
+      "body_bytes": 392944,
+      "title": "Top 20 Developers In Dubai | Property Projects & Brochures",
+      "description": [
+        "Compare 20 featured property developers in Dubai by project and community. Explore official websites, available brochures and enquiry options."
+      ],
+      "robots_meta": [
+        {
+          "name": "robots",
+          "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        }
+      ],
+      "canonical": [
+        "https://dubaipropertydevelopment.com/top-20-developers/"
+      ],
+      "h1": [
+        "Top 20 property developers in Dubai"
+      ],
+      "content_container": "[document]",
+      "article_element_count": 20,
+      "images": {
+        "total": 46,
+        "missing_alt_attribute": 0,
+        "empty_alt": 6
+      },
+      "links_to_other_audited_page": [
+        {
+          "text": "Featured developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "Top 50 developers",
+          "href": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/"
+        },
+        {
+          "text": "Top developers",
+          "href": "https://dubaipropertydevelopment.com/top-20-developers/"
+        },
+        {
+          "text": "Top 50 developers",
+          "href": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/"
+        }
+      ],
+      "time_elements": [],
+      "structured_data_summary": [
+        {
+          "valid_json": true,
+          "types": [
+            "BreadcrumbList"
+          ],
+          "scope": "JSON parsing and type inventory only; not rich-result eligibility"
+        }
+      ]
+    },
+    {
+      "requested_url": "https://dubaipropertydevelopment.com/robots.txt",
+      "final_url": "https://dubaipropertydevelopment.com/robots.txt",
+      "status": 200,
+      "redirects": [],
+      "content_type": "text/plain; charset=utf-8",
+      "x_robots_tag": null,
+      "body_sha256": "b3686d76fba06a576d93b1182369eabcf5af767965173eca74511a1353cb9a98",
+      "body_bytes": 132,
+      "robots_text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://dubaipropertydevelopment.com/sitemap_index.xml\n"
+    }
+  ],
+  "scope_notes": [
+    "Without a main or role=main element, heading and image counts use the whole document, including shared page components.",
+    "Image counts include responsive/hidden/template elements; empty alt text can be appropriate for decorative images.",
+    "Article elements counted 50 and 20 respectively; developer facts and every outbound link were not independently verified."
+  ]
+}

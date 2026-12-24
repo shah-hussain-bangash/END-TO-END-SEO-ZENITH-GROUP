@@ -1,0 +1,272 @@
+{
+  "captured_at_utc": "2026-12-24T05:54:22.016542+00:00",
+  "top50_h2_count": 42,
+  "repeated_h2_groups": 13,
+  "repeated_headings": [
+    {
+      "heading": "How to shortlist a Dubai property developer",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "What to compare before choosing a developer",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Top 50 Property Developers in Dubai: Overview and Insights",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "How to compare apartments, villas and mixed-use developments",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Commercial Opportunities with the Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Off-Plan Investment Insights: Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Luxury Living by the Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Smart and Sustainable Developments: Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Investment Hotspots by the Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Awards, Recognition, and Developer Credibility",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Future Outlook and Opportunities: Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Step-by-Step Guide to Investing with the Top 50 Property Developers in Dubai",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    },
+    {
+      "heading": "Conclusion and Call-to-Action: Explore Dubai’s Top 50 Property Developers",
+      "count": 2,
+      "ancestor_class_evidence": [
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-wide"
+        ],
+        [
+          "read-copy",
+          "dpblock",
+          "dj-edition",
+          "dj-phone"
+        ]
+      ]
+    }
+  ],
+  "rendering_limit": "Static ancestor classes suggest responsive copies; CSS computed visibility and actual rendered duplication not tested.",
+  "sitemap_checks": [
+    {
+      "url": "https://dubaipropertydevelopment.com/sitemap_index.xml",
+      "status": 200,
+      "child_sitemaps": [
+        "https://dubaipropertydevelopment.com/page-sitemap1.xml",
+        "https://dubaipropertydevelopment.com/page-sitemap2.xml",
+        "https://dubaipropertydevelopment.com/property-sitemap.xml"
+      ]
+    },
+    {
+      "url": "https://dubaipropertydevelopment.com/page-sitemap1.xml",
+      "status": 200,
+      "url_count": 199,
+      "target_present": true,
+      "target_records": [
+        {
+          "loc": "https://dubaipropertydevelopment.com/top-50-property-developers-in-dubai/",
+          "lastmod": "2026-12-23T12:42:27+00:00"
+        }
+      ]
+    },
+    {
+      "url": "https://dubaipropertydevelopment.com/page-sitemap2.xml",
+      "status": 200,
+      "url_count": 81,
+      "target_present": false,
+      "target_records": []
+    }
+  ]
+}

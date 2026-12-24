@@ -4,6 +4,8 @@
 
 ## Received and documented
 
+- [Live public page review](live-page-review.md): HTTP, declared canonical, robots metadata, cross-links and sampled sitemap inclusion checked on 24 December. Static inventory inconsistencies and responsive guide copies recorded; no fixes implemented.
+
 - [Top 50 developers page investigation](top-50-page-investigation.md): exact-date page-filtered comparison confirms 310 → 129 clicks. Query observations and incomplete country/device breakdowns are documented.
 
 - [Two-period Search Console comparison](search-comparison.md): earlier 23 June–21 September and later 22 September–21 December 2026; both 91 days. Clicks decreased 31.8% and impressions 17.8%; prioritized checks are proposed.

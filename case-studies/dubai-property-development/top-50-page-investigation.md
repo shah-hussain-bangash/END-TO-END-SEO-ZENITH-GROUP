@@ -66,6 +66,10 @@ The recent-period standalone export also reports 129 clicks in its page row and 
 
 Treat dimension findings as the supplied **incomplete breakdown**, not a full allocation of the page's 181-click loss. Do not impute the difference, scale the rows or assign the full loss to mobile or UAE traffic.
 
+## Live public follow-up · 24 December 2026
+
+[Inspect the current public page review](live-page-review.md). HTTP status, declared canonical, HTML indexing directives and sampled sitemap inclusion were checked. Developer inventory inconsistencies and responsive guide copies are documented for review. Google-selected canonical, rendered visibility, the cause of the historical decline and recovery are still unverified.
+
 ## Prioritized next checks
 
 | Priority | Check | Evidence to retain | Status |

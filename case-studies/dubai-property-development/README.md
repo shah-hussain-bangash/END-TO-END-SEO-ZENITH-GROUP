@@ -8,6 +8,7 @@ This collection turns historical working documents into an inspectable audit, ke
 
 | Case study | Inspect the work | Evidence status |
 |---|---|---|
+| Live public review | [Current HTTP, content and sitemap checks](live-page-review.md) | 24 Dec: public technical signals checked; editorial inconsistencies and responsive copies need review |
 | Page-level investigation | [Top 50 developers page](top-50-page-investigation.md) | Exact-date filtered export; clicks −58.4%, impressions −59.0%; breakdown incomplete |
 | Two-period search comparison | [Comparison and investigation priorities](search-comparison.md) | Two 91-day exports; clicks −31.8%, impressions −17.8%; cause not established |
 | Google Search performance | [Search Console results](search-performance.md) | 516 clicks and 135,445 impressions; 22 Sep–21 Dec 2026 |
