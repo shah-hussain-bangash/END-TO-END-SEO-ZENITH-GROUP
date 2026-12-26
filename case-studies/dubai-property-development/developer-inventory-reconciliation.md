@@ -108,3 +108,7 @@ The right column is a proposed reference label taken from the cards. A name repl
 These criteria remain **pending implementation**. This commit completes the internal comparison and draft preparation only.
 
 [Live public review](live-page-review.md) · [Traffic investigation](top-50-page-investigation.md) · [Case-study overview](README.md)
+
+## Responsive content candidate prepared · 26 December 2026
+
+[Review the aligned guide candidate](drafts/aligned-developer-guide/README.md). It uses the current 50 card names, matching descriptions and existing links in one responsive HTML block. A standalone preview and source inventory are included. This is a concrete draft for review, not a completed WordPress change or verified search recovery.

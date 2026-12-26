@@ -1,0 +1,20 @@
+{
+  "validated_on": "2026-12-26",
+  "method": "BeautifulSoup parsing and comparison with captured card inventory",
+  "checks": {
+    "fifty_source_profiles": true,
+    "fifty_fragment_profiles": true,
+    "fifty_preview_profiles": true,
+    "single_fragment_list": true,
+    "unique_element_ids": true,
+    "source_order_names_descriptions_links_match": true,
+    "no_scripts_forms_iframes": true,
+    "no_fragment_document_meta": true,
+    "preview_noindex_only": true,
+    "no_blank_link_labels": true,
+    "all_destinations_http_https": true
+  },
+  "profiles": 50,
+  "rendered_browser_qa": "not performed",
+  "live_deployment": "not performed"
+}
