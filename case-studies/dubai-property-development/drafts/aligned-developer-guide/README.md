@@ -32,3 +32,9 @@ GitHub displays HTML source rather than rendering the preview as a live page.
 7. Publish only after review, then record the actual revision and before/after evidence. This repository commit is not proof of a live fix.
 
 [Inventory reconciliation](../../developer-inventory-reconciliation.md) · [Case-study overview](../../README.md)
+
+## Visual review status · 26 December 2026
+
+Automated browser access to the isolated localhost preview was denied by the administrator's origin policy. No desktop or mobile rendering check passed or failed: neither was performed. Structural validation remains separate from visual acceptance.
+
+For manual review, download review-preview.html and open it locally. Check a normal desktop window and a narrow viewport around 390 px. Confirm readable text, no horizontal overflow, one profile list, all 50 names in order and usable links. WordPress theme/CSS integration and form behavior still require staging verification. The production website remains unchanged.
